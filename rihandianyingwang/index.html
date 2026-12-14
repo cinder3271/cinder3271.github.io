@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩电影网_日韩电影在线观看推荐_日韩影视片单解析</title>
+<meta name="description" content="日韩电影网提供日韩电影与剧集片单推荐、影评解析、导演专题与观影指南，帮助影迷高效发现高分日韩影视作品。">
+<meta name="keywords" content="日韩电影网,日韩电影,日韩影视,日韩电影推荐">
+<link rel="canonical" href="https://www.rihanmovie.example/">
+<meta property="og:title" content="日韩电影网_日韩电影在线观看推荐_日韩影视片单解析">
+<meta property="og:description" content="日韩电影网提供日韩电影与剧集片单推荐、影评解析、导演专题与观影指南。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "日韩电影网",
+  "url": "https://www.rihanmovie.example/",
+  "description": "日韩电影网是聚焦日韩电影与剧集的影视内容站点，提供片单推荐、影评解析与观影指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "日韩电影网",
+    "logo": "https://www.rihanmovie.example/logo.png"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f5f8b;
+  --brand-light:#2f7fb5;
+  --accent:#e06b4c;
+  --accent-dark:#c0502f;
+  --ink:#1c2530;
+  --ink-soft:#4a5a6b;
+  --line:#dfe6ee;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(31,95,139,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+}
+h1,h2,h3{line-height:1.35;color:var(--ink)}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.75rem 0;
+}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);display:flex;align-items:center;gap:.45rem;
+}
+.logo-mark{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;
+  box-shadow:var(--shadow);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.45rem .75rem;font-size:1rem;cursor:pointer;
+}
+.main-nav ul{
+  display:flex;gap:.25rem;list-style:none;margin:0;padding:0;
+}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;
+  font-size:.94rem;color:var(--ink-soft);font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus{background:#eaf2f9;color:var(--brand)}
+.main-nav a.active{color:var(--accent-dark);background:#fdf0eb}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#12395a 0%,#1f5f8b 45%,#2f7fb5 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 22%,rgba(224,107,76,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;
+  align-items:center;padding:4rem 0 4.5rem;
+}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.65rem);margin:0 0 1rem;color:#fff}
+.hero p{color:#dbe9f4;font-size:1.03rem;margin:0 0 1.2rem;max-width:44ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.hero-tags span{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);
+  padding:.28rem .8rem;border-radius:999px;font-size:.84rem;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:11px;
+  font-weight:700;font-size:.96rem;border:0;cursor:pointer;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(224,107,76,.35)}
+.btn-primary:hover{background:var(--accent-dark);transform:translateY(-2px);color:#fff}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.45)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);color:#fff;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);
+  border-radius:18px;padding:1.3rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;color:#fff;margin:0 0 .8rem;letter-spacing:.4px}
+.hero-card ul{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.hero-card li{
+  display:flex;justify-content:space-between;gap:.8rem;
+  font-size:.9rem;color:#e4eff7;border-bottom:1px dashed rgba(255,255,255,.18);
+  padding-bottom:.55rem;
+}
+.hero-card li:last-child{border-bottom:0;padding-bottom:0}
+.hero-card b{color:#ffd7c9}
+
+/* section */
+section{padding:3.2rem 0}
+.section-head{max-width:56ch;margin-bottom:1.8rem}
+.section-head .kicker{
+  color:var(--accent-dark);font-weight:800;font-size:.8rem;
+  letter-spacing:1.6px;text-transform:uppercase;display:block;margin-bottom:.35rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.75rem);margin:0 0 .6rem}
+.section-head p{color:var(--ink-soft);margin:0;font-size:.97rem}
+.surface{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.4rem;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .16s ease;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search-box{display:flex;gap:.6rem;margin-bottom:1.4rem;flex-wrap:wrap}
+.search-box input{
+  flex:1 1 220px;padding:.68rem 1rem;border:1px solid var(--line);
+  border-radius:11px;font-size:.95rem;font-family:inherit;background:#fff;
+}
+.search-box input::placeholder{color:#9aa9b8}
+.search-hint{font-size:.86rem;color:var(--ink-soft);min-height:1.2em;margin:-.6rem 0 1rem}
+
+/* movie grid */
+.movie-grid{
+  display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.3rem;
+}
+.movie-card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .2s ease,box-shadow .2s ease;
+  border:1px solid transparent;
+}
+.movie-card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(31,95,139,.18);border-color:#cfe0ee}
+.movie-card img{aspect-ratio:3/2;object-fit:cover;width:100%}
+.movie-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.movie-body h3{font-size:1.02rem;margin:0}
+.movie-meta{font-size:.82rem;color:var(--ink-soft);display:flex;gap:.5rem;flex-wrap:wrap}
+.badge{
+  background:#eaf2f9;color:var(--brand);border-radius:6px;
+  padding:.1rem .5rem;font-size:.76rem;font-weight:700;
+}
+.movie-body p{font-size:.88rem;color:var(--ink-soft);margin:0;flex:1}
+.card-actions{display:flex;gap:.5rem;align-items:center;margin-top:.2rem}
+.icon-btn{
+  background:#f1f6fa;border:1px solid var(--line);border-radius:9px;
+  padding:.32rem .7rem;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+  font-family:inherit;transition:all .16s ease;display:inline-flex;gap:.3rem;align-items:center;
+}
+.icon-btn:hover{background:#e3eef7;color:var(--brand);border-color:#b9d4e7}
+.icon-btn.liked{background:#fdeee8;border-color:#f2bda9;color:var(--accent-dark);font-weight:700}
+.icon-btn.faved{background:#eef7f0;border-color:#b4dcc0;color:#2e7d52;font-weight:700}
+.icon-btn:active{transform:scale(.96)}
+
+/* article / picks */
+.two-col{display:grid;grid-template-columns:1.5fr 1fr;gap:1.6rem;align-items:start}
+.article-list{display:grid;gap:1rem}
+.article-item{
+  background:var(--card);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  box-shadow:var(--shadow);transition:transform .18s ease;
+}
+.article-item:hover{transform:translateX(4px)}
+.article-item h3{margin:0 0 .35rem;font-size:1.03rem}
+.article-item p{margin:0;font-size:.9rem;color:var(--ink-soft)}
+.article-item .date{font-size:.78rem;color:var(--accent-dark);font-weight:700}
+.side-card{
+  background:linear-gradient(160deg,#12395a,#1f5f8b);color:#fff;
+  border-radius:var(--radius);padding:1.4rem;box-shadow:var(--shadow);
+}
+.side-card h3{color:#fff;margin:0 0 .7rem;font-size:1.05rem}
+.side-card p{color:#d9e8f3;font-size:.9rem;margin:0 0 .9rem}
+.side-card ol{margin:0;padding-left:1.2rem;color:#e8f2f9;font-size:.9rem;display:grid;gap:.45rem}
+
+/* reviews */
+.review-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1.2rem}
+.review-card{background:#fff;border-radius:var(--radius);padding:1.2rem;box-shadow:var(--shadow);border-left:4px solid var(--brand-light)}
+.review-card h3{margin:0 0 .4rem;font-size:1rem}
+.review-card .stars{color:#e0a03c;font-size:.9rem;letter-spacing:1px}
+.review-card p{font-size:.9rem;color:var(--ink-soft);margin:.4rem 0 .8rem}
+.review-card .who{font-size:.8rem;color:var(--brand);font-weight:700}
+
+/* faq */
+.faq-item{background:#fff;border-radius:12px;box-shadow:var(--shadow);margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:700;color:var(--ink);cursor:pointer;font-family:inherit;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f2f7fb}
+.faq-q .arrow{transition:transform .22s ease;color:var(--accent);font-size:.9rem}
+.faq-item.open .faq-q .arrow{transform:rotate(90deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1rem}
+.faq-a p{margin:0;font-size:.92rem;color:var(--ink-soft)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.6rem}
+.stat{background:#fff;border-radius:var(--radius);padding:1.1rem;text-align:center;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:1.5rem;color:var(--brand)}
+.stat span{font-size:.85rem;color:var(--ink-soft)}
+
+/* footer */
+.site-footer{background:#12395a;color:#c7dbea;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.87rem;color:#b9d0e0}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.site-footer a{color:#cfe3f0}
+.site-footer a:hover{color:#ffd7c9}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:1.6rem;padding-top:1rem;
+  font-size:.82rem;color:#9fb9cd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translateX(-50%) translateY(20px);
+  background:#1c2530;color:#fff;padding:.7rem 1.3rem;border-radius:11px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:99;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:44px;height:44px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,95,139,.35);opacity:0;pointer-events:none;
+  transition:opacity .25s ease,transform .25s ease;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-light);transform:translateY(-3px)}
+
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem}
+  .two-col{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .28s ease;
+    box-shadow:0 12px 24px rgba(31,95,139,.12);
+  }
+  .main-nav.open{max-height:340px}
+  .main-nav ul{flex-direction:column;padding:.5rem 4vw 1rem}
+  .main-nav a{padding:.7rem .8rem}
+  .header-inner{position:relative}
+  section{padding:2.4rem 0}
+  .movie-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions{flex-direction:column;align-items:stretch}
+  .btn{text-align:center}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr}
+  .hero-card li{flex-direction:column;gap:.15rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="日韩电影网首页">
+      <span class="logo-mark" aria-hidden="true">影</span>日韩电影网
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#picks">片单推荐</a></li>
+        <li><a href="#news">影视资讯</a></li>
+        <li><a href="#reviews">影评解析</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="hero-title">日韩电影网：在光影中读懂日韩电影的温度与锋芒</h1>
+        <p>日韩电影网专注整理日韩电影与剧集的高分片单、题材脉络与导演风格，从治愈日常到悬疑犯罪，从青春校园到社会写实，帮影迷在庞大的片海中快速找到值得花两小时的那一部。</p>
+        <div class="hero-tags">
+          <span>高分片单</span><span>导演专题</span><span>影评解析</span>
+          <span>观影指南</span><span>经典重看</span><span>新片速递</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#picks">浏览精选片单</a>
+          <a class="btn btn-ghost" href="#guide">查看观影指南</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周热度榜">
+        <h2>本周日韩电影热度榜</h2>
+        <ul>
+          <li><span>《雨夜来信》</span><b>★ 9.1</b></li>
+          <li><span>《海街汽水》</span><b>★ 8.8</b></li>
+          <li><span>《沉默的第七层》</span><b>★ 8.6</b></li>
+          <li><span>《春日列车长》</span><b>★ 8.5</b></li>
+          <li><span>《冬港灯火》</span><b>★ 8.3</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="picks" aria-labelledby="picks-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Editor's Picks</span>
+        <h2 id="picks-title">日韩电影精选片单</h2>
+        <p>以下片单由日韩电影网编辑团队按题材与观影情绪整理，可通过标签筛选或关键词搜索，快速定位想看的方向。</p>
+      </div>
+
+      <div class="search-box">
+        <input type="search" id="movieSearch" placeholder="输入片名、导演或题材关键词，如：治愈、悬疑、是枝" aria-label="搜索片单">
+        <button class="btn btn-primary" id="searchBtn" type="button">搜索</button>
+      </div>
+      <p class="search-hint" id="searchHint" role="status" aria-live="polite"></p>
+
+      <div class="filter-bar" role="group" aria-label="片单标签筛选">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="日影" type="button">日本电影</button>
+        <button class="chip" data-tag="韩影" type="button">韩国电影</button>
+        <button class="chip" data-tag="治愈" type="button">治愈日常</button>
+        <button class="chip" data-tag="悬疑" type="button">悬疑犯罪</button>
+        <button class="chip" data-tag="经典" type="button">经典重现</button>
+      </div>
+
+      <div class="movie-grid" id="movieGrid">
+        <article class="movie-card" data-tags="日影 治愈">
+          <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=640&q=70" alt="日韩电影网推荐日影《雨夜来信》的雨夜街景剧照" loading="lazy">
+          <div class="movie-body">
+            <h3>雨夜来信</h3>
+            <div class="movie-meta"><span class="badge">日本</span><span>剧情 / 治愈</span><span>★ 9.1</span></div>
+            <p>一封寄错地址的手写信，把两个陌生人的雨季连成一条安静的线。日韩电影网评价其“温柔得有重量的克制叙事”。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">128</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tags="韩影 悬疑">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=640&q=70" alt="日韩电影网推荐韩影《沉默的第七层》的城市夜景氛围图" loading="lazy">
+          <div class="movie-body">
+            <h3>沉默的第七层</h3>
+            <div class="movie-meta"><span class="badge">韩国</span><span>悬疑 / 犯罪</span><span>★ 8.6</span></div>
+            <p>老旧写字楼的第七层从不亮灯，一名夜间保安决定查清这层楼的沉默。节奏冷峻，反转密度高。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">96</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tags="日影 经典">
+          <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=640&q=70" alt="日韩电影网经典日影片单《海街汽水》的蓝调海岸画面" loading="lazy">
+          <div class="movie-body">
+            <h3>海街汽水</h3>
+            <div class="movie-meta"><span class="badge">日本</span><span>家庭 / 经典</span><span>★ 8.8</span></div>
+            <p>三姐妹与突然出现的同父异母妹妹，在海岸小镇共度一个夏天。关于原谅与共同生活，适合反复重看。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">173</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tags="韩影 治愈">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=640&q=70" alt="日韩电影网治愈系韩影《春日列车长》的清晨铁道场景" loading="lazy">
+          <div class="movie-body">
+            <h3>春日列车长</h3>
+            <div class="movie-meta"><span class="badge">韩国</span><span>生活 / 治愈</span><span>★ 8.5</span></div>
+            <p>一名即将退休的列车长，用最后一趟班车串联起小站居民的故事。日常质感细腻，轻微暖意贯穿始终。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">84</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tags="日影 悬疑">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=640&q=70" alt="日韩电影网悬疑日影《冬港灯火》的夜间港口氛围" loading="lazy">
+          <div class="movie-body">
+            <h3>冬港灯火</h3>
+            <div class="movie-meta"><span class="badge">日本</span><span>悬疑 / 社会</span><span>★ 8.3</span></div>
+            <p>一场渔业纠纷牵出港口小镇的旧案。日韩电影网点评：外壳是推理，内核是小镇的集体记忆。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">61</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="movie-card" data-tags="韩影 经典">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=640&q=70" alt="日韩电影网经典韩影片单《旧巷回声》的城市街巷剧照" loading="lazy">
+          <div class="movie-body">
+            <h3>旧巷回声</h3>
+            <div class="movie-meta"><span class="badge">韩国</span><span>剧情 / 经典</span><span>★ 8.4</span></div>
+            <p>拆迁前的最后一条老巷，住着一位修鞋匠和一群不肯搬走的人。群像扎实，情绪收放极其克制。</p>
+            <div class="card-actions">
+              <button class="icon-btn like-btn" type="button" aria-pressed="false">♡ <span class="like-num">112</span></button>
+              <button class="icon-btn fav-btn" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">News &amp; Trends</span>
+        <h2 id="news-title">日韩影视资讯与话题观察</h2>
+        <p>日韩电影网持续记录日韩影视产业的创作动向、电影节动态与观众讨论热点，帮助读者把握观影风向。</p>
+      </div>
+
+      <div class="two-col">
+        <div class="article-list">
+          <article class="article-item">
+            <span class="date">2026 年 12 月 3 日</span>
+            <h3>日韩电影网年度片单：日影的日常叙事为何持续被讨论</h3>
+            <p>这一年里，日本电影在小众影展与线上讨论中反复出现“日常叙事”关键词。观众更愿意关注人物在普通空间中的微妙选择，而不是强烈的外部冲突。日韩电影网的片单统计显示，治愈与生活流的搜索热度同比明显上升，人物关系、季节变化与场景质感成为评论里出现频率最高的评价维度。</p>
+          </article>
+          <article class="article-item">
+            <span class="date">2026 年 11 月 26 日</span>
+            <h3>韩国类型片新趋势：社会议题与悬疑结构的融合</h3>
+            <p>近期多部韩国电影把小镇、港口、老城区作为故事发生地，用悬疑结构承载社会观察。日韩电影网编辑在整理片单时发现，这类作品的共同点是：案件只是入口，真正被检视的是群体之间的沉默与共谋。对于喜欢推理又希望有现实余味的观众，这是值得关注的一条线索。</p>
+          </article>
+          <article class="article-item">
+            <span class="date">2026 年 11 月 18 日</span>
+            <h3>冬季观影清单：适合一个人慢慢看完的日韩电影</h3>
+            <p>气温下降之后，节奏缓慢、室内场景多的日韩电影更容易被接受。日韩电影网推荐从《雨夜来信》《春日列车长》这类情绪温和的作品入手，再用《冬港灯火》这样的悬疑片作为调剂，形成一组冷热身交替的冬季片单。</p>
+          </article>
+          <article class="article-item">
+            <span class="date">2026 年 11 月 9 日</span>
+            <h3>从配乐到空镜：日韩电影中最容易被忽略的三个细节</h3>
+            <p>空镜往往承担着情绪留白的功能，配乐则在关键处决定观众对角色的信任程度。日韩电影网在影评解析中反复提醒读者：看日韩电影时不妨留意环境音、留白镜头与停顿节奏，这三者常常比台词更接近导演真正想说的话。</p>
+          </article>
+        </div>
+
+        <aside class="side-card" aria-label="观众关注榜">
+          <h3>观众近期最常检索的日韩电影议题</h3>
+          <p>基于站内搜索与收藏行为的整理，以下方向讨论热度较高：</p>
+          <ol>
+            <li>高分日影推荐与重看价值</li>
+            <li>韩国悬疑片反转结构拆解</li>
+            <li>治愈系日韩电影入门顺序</li>
+            <li>导演风格对比与代表作梳理</li>
+            <li>家庭题材影片的情绪处理</li>
+          </ol>
+        </aside>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b>1200+</b><span>收录日韩影片条目</span></div>
+        <div class="stat"><b>86</b><span>导演专题梳理</span></div>
+        <div class="stat"><b>240</b><span>原创影评与解析</span></div>
+        <div class="stat"><b>18</b><span>主题化观影片单</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews" aria-labelledby="reviews-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Reviews</span>
+        <h2 id="reviews-title">影评解析与观众声音</h2>
+        <p>日韩电影网的影评强调可验证的观看体验：不剧透关键情节，但说清一部日韩电影的气质、节奏与适合的观看心境。</p>
+      </div>
+
+      <div class="review-grid">
+        <article class="review-card">
+          <div class="stars" aria-label="评分五星中的四星半">★★★★☆</div>
+          <h3>《雨夜来信》的克制，是一种成熟的温柔</h3>
+          <p>影片几乎没有激烈的情绪爆发，人物在各自的沉默中完成理解。日韩电影网认为，这类日影的价值在于它允许观众慢慢进入角色的世界，而不是急着给出答案。</p>
+          <div class="who">—— 编辑推荐 · 林之深</div>
+        </article>
+        <article class="review-card">
+          <div class="stars" aria-label="评分五星中的四星">★★★★☆</div>
+          <h3>《沉默的第七层》把悬疑拍成了空间寓言</h3>
+          <p>不亮灯的楼层本身就是一个隐喻。影片用重复的巡查动线制造压力，再把调查线索嵌进日常细节，属于值得暂停回看的韩影类型片样本。</p>
+          <div class="who">—— 影评作者 · 陈默</div>
+        </article>
+        <article class="review-card">
+          <div class="stars" aria-label="评分五星中的四星半">★★★★☆</div>
+          <h3>《海街汽水》的夏天，是日影生活流的常青模板</h3>
+          <p>四季、餐桌与家人之间的空隙被细致保留。日韩电影网不建议用剧情密度衡量这类作品，更适合按照“看完是否更愿意好好吃饭”的状态去判断它的成功。</p>
+          <div class="who">—— 重看栏目 · 苏禾</div>
+        </article>
+        <article class="review-card">
+          <div class="stars" aria-label="评分五星中的四星">★★★★☆</div>
+          <h3>《冬港灯火》在悬疑外壳里装下了小镇伦理</h3>
+          <p>案件的推进节奏稳健，真正令人记住的是居民面对真相时的退缩。作为韩影社会题材与推理结合的一次尝试，它的讨论空间大于结论本身。</p>
+          <div class="who">—— 专题观察 · 何安</div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">Viewing Guide</span>
+        <h2 id="guide-title">日韩电影观影指南</h2>
+        <p>不同心情适合不同气质的日韩电影。日韩电影网按观看场景整理了几条入门路径，方便新老观众按需选择。</p>
+      </div>
+
+      <div class="article-list">
+        <article class="article-item">
+          <h3>想放松时：从治愈系日影开始</h3>
+          <p>优先选择生活流叙事明显、冲突温和的作品，例如《雨夜来信》《海街汽水》。这类日韩电影通常有较稳定的季节感与场景感，适合在夜晚或周末整块时间观看，不建议快进，因为许多情绪藏在停顿和空镜中。</p>
+        </article>
+        <article class="article-item">
+          <h3>想被故事抓住时：挑韩国类型片</h3>
+          <p>韩国电影在悬疑与犯罪类型上的结构训练相当成熟，镜头调度与节奏控制清晰。观看《沉默的第七层》《冬港灯火》时，可以留意线索提前埋设的位置，第二次重看往往能有不同的推理快感。</p>
+        </article>
+        <article class="article-item">
+          <h3>想看得更深入：按导演作品顺序追</h3>
+          <p>日韩电影网建议在站内导演专题中，按创作年份顺序观看同一位导演的三到四部代表作，比零散观看更容易察觉作者在题材、镜头语言与人物设置上的连续性，也能解释某些反复出现的母题。</p>
+        </article>
+        <article class="article-item">
+          <h3>想快速判断：先看气质再看评分</h3>
+          <p>单纯依赖评分容易错过风格类作品。可以先确认影片属于温暖日常、冷峻悬疑还是家庭群像，再结合日韩电影网给出的关键词与代表评语做判断。题材匹配度往往比绝对分数更能决定你这一次的观看体验。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faq-title">关于日韩电影网的常见问题</h2>
+        <p>以下是读者在检索日韩电影与片单时最常提出的问题，点击标题即可展开查看。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">日韩电影网的片单是依据什么整理的？<span class="arrow" aria-hidden="true">▶</span></button>
+          <div class="faq-a"><p>片单主要依据题材、观看情绪、导演风格与观众讨论热度综合整理。编辑团队会同时参考评分结构、评论关键词与重看价值，避免只看单一指标，让片单更贴近不同观影场景的需求。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何快速找到适合自己的日韩电影？<span class="arrow" aria-hidden="true">▶</span></button>
+          <div class="faq-a"><p>可以先在本页片单区域使用标签筛选，比如选择“治愈日常”或“悬疑犯罪”，再用关键词搜索导演或题材。若不确定喜好，建议从观影指南中的入门路径开始，两三次之后就会更清楚自己的偏向。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">影评解析会不会透露关键剧情？<span class="arrow" aria-hidden="true">▶</span></button>
+          <div class="faq-a"><p>日韩电影网的影评会说明影片气质、节奏与结构特点，但不展开关键反转与结局，便于观众在了解影片是否合口味的同时保留第一次观看的体验。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">为什么某些经典日韩电影会被反复推荐？<span class="arrow" aria-hidden="true">▶</span></button>
+          <div class="faq-a"><p>经典作品通常在人物塑造、情绪处理或类型创新上有稳定的示范意义，重看时能发现第一次忽略的细节。片单保留这些影片，是希望新观众能从相对成熟的样本入门，再逐步拓展到更小众的作品。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>日韩电影网</h4>
+        <p>日韩电影网是一个聚焦日韩电影与剧集的影视内容站点，提供片单推荐、影评解析、导演专题与观影指南，帮助影迷发现值得花时间的好故事。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#picks">日韩电影精选片单</a></li>
+          <li><a href="#news">日韩影视资讯</a></li>
+          <li><a href="#reviews">影评解析</a></li>
+          <li><a href="#guide">观影指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门关键词</h4>
+        <ul>
+          <li>日韩电影推荐</li>
+          <li>高分日影片单</li>
+          <li>韩国悬疑电影</li>
+          <li>治愈系日韩电影</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日韩电影网 · 内容仅供影迷参考</span>
+      <span>关键词：日韩电影网、日韩电影、日韩影视片单</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      document.querySelectorAll('.main-nav a').forEach(function(a){a.classList.remove('active');});
+      e.target.classList.add('active');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('.movie-card');
+  var searchHint = document.getElementById('searchHint');
+  var currentTag = 'all';
+  var currentQuery = '';
+
+  function applyFilter(){
+    var visible = 0;
+    var q = currentQuery.trim().toLowerCase();
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var tagOk = currentTag === 'all' || tags.indexOf(currentTag) !== -1;
+      var text = card.textContent.toLowerCase();
+      var queryOk = q === '' || text.indexOf(q) !== -1;
+      var show = tagOk && queryOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    if(q !== '' || currentTag !== 'all'){
+      searchHint.textContent = '已为您筛选出 ' + visible + ' 部符合条件的日韩电影作品。';
+    } else {
+      searchHint.textContent = '';
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+
+  var searchInput = document.getElementById('movieSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    currentQuery = searchInput.value;
+    applyFilter();
+    if(currentQuery.trim() !== '' && searchHint.textContent.indexOf('0 部') !== -1){
+      showToast('未找到匹配的日韩电影，换个关键词试试');
+    }
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+  var inputTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(inputTimer);
+    inputTimer = setTimeout(doSearch, 260);
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.like-num');
+      var n = parseInt(numEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : n - 1;
+      btn.firstChild.nodeValue = liked ? '♥ ' : '♡ ';
+      if(liked) showToast('已为该日韩电影点赞');
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var faved = btn.classList.toggle('faved');
+      btn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+      btn.textContent = faved ? '★ 已收藏' : '☆ 收藏';
+      showToast(faved ? '已加入日韩电影收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
