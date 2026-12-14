@@ -1,0 +1,902 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>雨燕篮球直播_雨燕篮球直播在线观看_雨燕体育篮球赛事直播</title>
+<meta name="description" content="雨燕篮球直播专注篮球赛事在线观看，提供NBA、CBA与街头篮球高清直播、实时比分、赛后集锦与赛事资讯，多端同步，畅享流畅篮球观赛体验。">
+<meta name="keywords" content="雨燕篮球直播,雨燕篮球直播在线观看,雨燕体育篮球赛事直播">
+<link rel="preload" as="image" href="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1600&q=80">
+<style>
+:root{
+  --brand:#1652d8;
+  --brand-deep:#0d2f80;
+  --brand-soft:#e6eeff;
+  --accent:#ff8a1f;
+  --ink:#131a2b;
+  --ink-2:#47526b;
+  --line:#dde3f0;
+  --bg:#f5f7fd;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,34,80,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0}
+ul{margin:0;padding:0;list-style:none}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;letter-spacing:.02em;color:var(--brand-deep)}
+.logo-mark{
+  width:38px;height:38px;border-radius:12px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),#3f8bff 60%,var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:1.05rem;font-weight:900;
+}
+.main-nav ul{display:flex;gap:.35rem;align-items:center}
+.main-nav a{
+  display:block;padding:.45rem .78rem;border-radius:10px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:40px;cursor:pointer;padding:0;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);transition:transform .25s;
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+.nav-toggle[aria-expanded="true"] span{background:transparent}
+.nav-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#0b2660 0%,#1447bd 55%,#2a6ff0 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 78% 18%,rgba(255,138,31,.32),transparent 46%),
+             radial-gradient(circle at 12% 82%,rgba(255,255,255,.14),transparent 52%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.08fr .92fr;gap:2.4rem;align-items:center;
+  padding:3.2rem 0 3.6rem;
+}
+.hero h1{font-size:clamp(1.65rem,3.4vw,2.6rem);font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:#ffd79a}
+.hero-lead{margin:1rem 0 0;color:#d6e2ff;font-size:1.02rem;max-width:38rem}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.85rem;color:#bcccf3}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.9rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border-radius:999px;
+  padding:.68rem 1.5rem;font-size:.95rem;font-weight:600;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--accent);color:#241200;box-shadow:0 8px 22px rgba(255,138,31,.35)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 12px 26px rgba(255,138,31,.45)}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:rgba(255,255,255,.06)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(4,14,44,.45)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-badge{
+  position:absolute;left:14px;bottom:14px;background:rgba(9,22,54,.82);
+  border:1px solid rgba(255,255,255,.22);border-radius:12px;padding:.5rem .8rem;
+  font-size:.8rem;display:flex;align-items:center;gap:.5rem;color:#e8efff;
+}
+.dot-live{width:8px;height:8px;border-radius:50%;background:#ff4d4d;box-shadow:0 0 0 4px rgba(255,77,77,.22);animation:pulse 1.6s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+
+/* ---------- section basics ---------- */
+section{padding:3.4rem 0}
+.section-head{max-width:44rem;margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand);background:var(--brand-soft);padding:.25rem .75rem;border-radius:999px;
+  text-transform:uppercase;margin-bottom:.8rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.3vw,1.85rem);font-weight:800;color:var(--brand-deep)}
+.section-head p{margin:.7rem 0 0;color:var(--ink-2);font-size:.98rem}
+
+/* ---------- match cards ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem 1.05rem;font-size:.9rem;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.is-active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(22,82,216,.28)}
+.match-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(18,34,80,.14);border-color:#c3d3f5}
+.card-media{position:relative;overflow:hidden}
+.card-media img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.05)}
+.tag{
+  position:absolute;top:12px;left:12px;background:rgba(11,38,96,.86);color:#fff;
+  font-size:.74rem;padding:.22rem .62rem;border-radius:999px;letter-spacing:.04em;
+}
+.tag.hot{background:rgba(255,77,77,.92)}
+.card-body{padding:1.1rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{font-size:1.06rem;font-weight:700}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#7b869e;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line)}
+.link-more{color:var(--brand);font-weight:600}
+.link-more:hover,.link-more:focus-visible{text-decoration:underline}
+
+/* ---------- feature / split ---------- */
+.split{display:grid;grid-template-columns:1.02fr .98fr;gap:2.6rem;align-items:center}
+.split-media{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split-media img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.feature-list{display:grid;gap:1rem;margin-top:1.6rem}
+.feature-item{display:flex;gap:.9rem;padding:1rem 1.1rem;background:#fff;border:1px solid var(--line);border-radius:14px;transition:border-color .2s,transform .2s}
+.feature-item:hover{border-color:#b9cdf6;transform:translateX(3px)}
+.feature-ico{
+  flex:0 0 40px;height:40px;border-radius:11px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand-deep);font-weight:800;font-size:1rem;
+}
+.feature-item h3{font-size:1rem;margin-bottom:.15rem}
+.feature-item p{margin:0;font-size:.89rem;color:var(--ink-2)}
+
+/* ---------- schedule table ---------- */
+.schedule{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+.schedule-row{
+  display:grid;grid-template-columns:110px 1fr 1fr auto;gap:1rem;align-items:center;
+  padding:.95rem 1.2rem;border-bottom:1px solid var(--line);font-size:.93rem;
+  transition:background .18s;
+}
+.schedule-row:last-child{border-bottom:none}
+.schedule-row:hover{background:#f7faff}
+.schedule-head{background:var(--brand-soft);font-weight:700;font-size:.82rem;color:var(--brand-deep);letter-spacing:.05em}
+.schedule-time{font-variant-numeric:tabular-nums;color:var(--brand);font-weight:700}
+.schedule-team{font-weight:600}
+.status-pill{font-size:.76rem;padding:.18rem .6rem;border-radius:999px;background:#eaf6ee;color:#1c7a3f;white-space:nowrap}
+.status-pill.done{background:#eef1f7;color:#65708a}
+.status-pill.wait{background:#fff3e3;color:#a85b06}
+
+/* ---------- article feed ---------- */
+.feed{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.article{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.3rem;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:.6rem;
+  transition:border-color .2s,transform .2s;
+}
+.article:hover{border-color:#bfd0f6;transform:translateY(-3px)}
+.article h3{font-size:1.05rem}
+.article p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.article-foot{display:flex;justify-content:space-between;align-items:center;font-size:.82rem;color:#7b869e;margin-top:auto;padding-top:.55rem}
+
+/* ---------- interactive actions ---------- */
+.actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.3rem .8rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.is-on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-deep);font-weight:600}
+.icon-btn.is-like{background:#fff0f0;border-color:#ff8a8a;color:#c92a2a}
+
+/* ---------- FAQ ---------- */
+.faq{max-width:56rem;margin:0 auto}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .arrow{transition:transform .25s;color:var(--brand);font-size:.85rem}
+.faq-q[aria-expanded="true"] .arrow{transform:rotate(180deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{margin:0;padding:0 1.2rem 1.1rem;font-size:.9rem;color:var(--ink-2)}
+
+/* ---------- CTA band ---------- */
+.cta-band{
+  background:linear-gradient(120deg,#0b2660,#1747bd 60%,#2f77f6);
+  color:#fff;border-radius:22px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 20px 50px rgba(11,38,96,.25);
+}
+.cta-band h2{font-size:clamp(1.3rem,2.4vw,1.8rem);color:#fff}
+.cta-band p{color:#cfdcff;max-width:38rem;margin:.7rem auto 0;font-size:.96rem}
+.cta-band .hero-cta{justify-content:center}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0b1526;color:#a9b6d0;padding:2.8rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.9rem}
+.site-footer p{font-size:.88rem;margin:.4rem 0;line-height:1.7}
+.site-footer a:hover,.site-footer a:focus-visible{color:#fff;text-decoration:underline}
+.site-footer li{margin-bottom:.45rem;font-size:.88rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem;font-size:.8rem;color:#7e8ca8;
+}
+
+/* ---------- toast / backtop ---------- */
+.toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);
+  background:#0c1f43;color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.backtop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 26px rgba(22,82,216,.4);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:90;
+}
+.backtop.show{opacity:1;pointer-events:auto}
+.backtop:hover{transform:translateY(-3px)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0 3rem}
+  .hero-figure{max-width:560px}
+  .match-grid{grid-template-columns:repeat(2,1fr)}
+  .split{grid-template-columns:1fr;gap:1.8rem}
+  .feed{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 14px 24px rgba(18,34,80,.08);
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem}
+  .main-nav a{padding:.7rem .8rem;border-radius:10px}
+  .match-grid{grid-template-columns:1fr}
+  .schedule-row{grid-template-columns:1fr 1fr;gap:.4rem;font-size:.88rem}
+  .schedule-row .schedule-status{grid-column:1/-1}
+  .schedule-head{display:none}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  section{padding:2.6rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="雨燕篮球直播首页">
+      <span class="logo-mark" aria-hidden="true">燕</span>
+      <span>雨燕篮球直播</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#live">今日直播</a></li>
+        <li><a href="#feature">观赛体验</a></li>
+        <li><a href="#schedule">赛程速览</a></li>
+        <li><a href="#news">赛事资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">加入雨燕</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.14);color:#ffe3bd">雨燕体育 · 篮球频道</span>
+        <h1 id="heroTitle">雨燕篮球直播，把每一记<em>绝杀</em>都留在屏幕里</h1>
+        <p class="hero-lead">
+          雨燕篮球直播为热爱篮球的球迷提供稳定的赛事在线观看通道，覆盖职业联赛、城市邀请赛与街头三对三。
+          高清画面、低延迟解说、实时比分同步，手机与电脑都能随时进入球场。打开雨燕篮球直播，让每一次快攻和每一个三分都有清晰回响。
+        </p>
+        <div class="hero-stats">
+          <div><b>120+</b><span>覆盖赛事场次/月</span></div>
+          <div><b>4 端</b><span>手机·平板·电脑·电视</span></div>
+          <div><b>≤3s</b><span>平均画面延迟</span></div>
+        </div>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#live">进入今日直播</a>
+          <a class="btn btn-ghost" href="#schedule">查看完整赛程</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=1200&q=80"
+             alt="雨燕篮球直播中的室内篮球场全景，球员正在快攻上篮" width="1200" height="900" loading="eager">
+        <figcaption class="hero-badge"><span class="dot-live" aria-hidden="true"></span>雨燕篮球直播 · 高清信号稳定输出中</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- LIVE -->
+  <section id="live" aria-labelledby="liveTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">今日直播</span>
+        <h2 id="liveTitle">雨燕篮球直播今日推荐场次</h2>
+        <p>按赛事类型筛选你关心的直播，点击卡片右侧即可进入对应直播间。雨燕篮球直播在线观看支持清晰度切换与回看，不用担心错过关键回合。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="赛事类型筛选">
+        <button class="chip is-active" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="pro" aria-pressed="false">职业联赛</button>
+        <button class="chip" data-filter="city" aria-pressed="false">城市赛事</button>
+        <button class="chip" data-filter="street" aria-pressed="false">街头三对三</button>
+      </div>
+
+      <div class="match-grid" id="matchGrid">
+        <article class="card" data-type="pro">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=800&q=80" alt="雨燕篮球直播职业联赛现场，球员在篮下强攻" loading="lazy">
+            <span class="tag hot">直播中</span>
+          </div>
+          <div class="card-body">
+            <h3>东部焦点战：蓝翼 vs 海港</h3>
+            <p>两队本赛季第三次交手，外线手感与篮板争夺将决定第四节走势。雨燕篮球直播提供双语解说切换。</p>
+            <div class="card-meta"><span>19:35 开赛</span><a class="link-more" href="#live">进入直播 →</a></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="pro">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?auto=format&fit=crop&w=800&q=80" alt="雨燕篮球直播职业联赛场馆观众席与记分牌" loading="lazy">
+            <span class="tag">今晚预告</span>
+          </div>
+          <div class="card-body">
+            <h3>西部对抗：山鹰 vs 星火</h3>
+            <p>快速攻防转换是山鹰的招牌，星火则依靠内线高度压制节奏。赛前数据对比已在雨燕篮球直播频道更新。</p>
+            <div class="card-meta"><span>21:00 开赛</span><a class="link-more" href="#live">预约提醒 →</a></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="city">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1504457047772-27faf1c00561?auto=format&fit=crop&w=800&q=80" alt="城市篮球邀请赛中的球员运球突破画面" loading="lazy">
+            <span class="tag">城市邀请赛</span>
+          </div>
+          <div class="card-body">
+            <h3>城市篮球邀请赛 · 半决赛</h3>
+            <p>来自六座城市的业余强队同场竞技，雨燕篮球直播为基层球队提供与职业赛事同样的转播规格。</p>
+            <div class="card-meta"><span>20:00 开赛</span><a class="link-more" href="#live">进入直播 →</a></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="street">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?auto=format&fit=crop&w=800&q=80" alt="街头三对三篮球赛在户外球场进行的画面" loading="lazy">
+            <span class="tag hot">高热度</span>
+          </div>
+          <div class="card-body">
+            <h3>夜场街球三对三 · 决胜轮</h3>
+            <p>环绕声与场边收音让街头氛围更直接。雨燕篮球直播在线观看支持弹幕互动，赛后可回看精彩扣篮。</p>
+            <div class="card-meta"><span>20:30 开赛</span><a class="link-more" href="#live">进入直播 →</a></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="city">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1518063319789-7217e6706b04?auto=format&fit=crop&w=800&q=80" alt="高校篮球联赛啦啦队与球场灯光" loading="lazy">
+            <span class="tag">校园联赛</span>
+          </div>
+          <div class="card-body">
+            <h3>高校篮球联赛 · 八强战</h3>
+            <p>年轻球员的舞台同样值得被看见，雨燕篮球直播记录每一次成长的投篮与拼抢。</p>
+            <div class="card-meta"><span>18:50 开赛</span><a class="link-more" href="#live">进入直播 →</a></div>
+          </div>
+        </article>
+
+        <article class="card" data-type="pro">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1505666287802-931dc83948e9?auto=format&fit=crop&w=800&q=80" alt="篮球比赛暂停时段教练布置战术" loading="lazy">
+            <span class="tag">赛后回看</span>
+          </div>
+          <div class="card-body">
+            <h3>昨日焦点战完整回看</h3>
+            <p>包含战术板复盘与关键时刻多角度回放，雨燕篮球直播把整场比赛拆解成看得懂的内容。</p>
+            <div class="card-meta"><span>已结束</span><a class="link-more" href="#news">看复盘 →</a></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURE -->
+  <section id="feature" aria-labelledby="featureTitle">
+    <div class="wrap">
+      <div class="split">
+        <figure class="split-media" style="margin:0">
+          <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1000&q=80"
+               alt="雨燕篮球直播多端观赛示意，手持设备显示篮球比赛画面" loading="lazy" width="1000" height="800">
+        </figure>
+        <div>
+          <div class="section-head" style="margin-bottom:0">
+            <span class="eyebrow">观赛体验</span>
+            <h2 id="featureTitle">雨燕篮球直播，为每一帧画面负责</h2>
+            <p>我们相信直播的底色是稳定。雨燕篮球直播在线观看采用多节点分发与自适应码率，在移动网络与家庭宽带上都能保持清晰流畅。</p>
+          </div>
+          <div class="feature-list">
+            <div class="feature-item">
+              <span class="feature-ico" aria-hidden="true">稳</span>
+              <div>
+                <h3>多线路热备</h3>
+                <p>主线路出现波动时自动切换，雨燕篮球直播在线观看过程中无需手动刷新页面。</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-ico" aria-hidden="true">清</span>
+              <div>
+                <h3>高清画质自适应</h3>
+                <p>从流畅到超清按网络状况平滑调整，关键球不糊、比分不糊，雨燕篮球直播保持细节可见。</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-ico" aria-hidden="true">快</span>
+              <div>
+                <h3>实时比分与数据</h3>
+                <p>篮板、助攻、命中率随比赛进程同步刷新，雨燕体育篮球赛事直播把数据放进观赛动线。</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-ico" aria-hidden="true">回</span>
+              <div>
+                <h3>全场回看与集锦</h3>
+                <p>错过的第四节可以补，错过的绝杀也能补。雨燕篮球直播为每场赛事提供回看入口。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">赛程速览</span>
+        <h2 id="scheduleTitle">雨燕篮球直播本周重点赛程</h2>
+        <p>以下时段均可通过雨燕篮球直播在线观看，开赛前三十分钟开放直播间，建议提前收藏本页以免错过。</p>
+      </div>
+      <div class="schedule" role="table" aria-label="雨燕篮球直播本周赛程">
+        <div class="schedule-row schedule-head" role="row">
+          <span role="columnheader">时间</span>
+          <span role="columnheader">对阵</span>
+          <span role="columnheader">频道</span>
+          <span role="columnheader">状态</span>
+        </div>
+        <div class="schedule-row" role="row">
+          <span class="schedule-time" role="cell">12/03 19:35</span>
+          <span class="schedule-team" role="cell">蓝翼 vs 海港</span>
+          <span role="cell">雨燕篮球直播 · 主频道</span>
+          <span class="schedule-status" role="cell"><span class="status-pill wait">即将开始</span></span>
+        </div>
+        <div class="schedule-row" role="row">
+          <span class="schedule-time" role="cell">12/03 21:00</span>
+          <span class="schedule-team" role="cell">山鹰 vs 星火</span>
+          <span role="cell">雨燕体育篮球赛事直播</span>
+          <span class="schedule-status" role="cell"><span class="status-pill wait">即将开始</span></span>
+        </div>
+        <div class="schedule-row" role="row">
+          <span class="schedule-time" role="cell">12/04 18:50</span>
+          <span class="schedule-team" role="cell">高校联赛八强战</span>
+          <span role="cell">雨燕篮球直播 · 校园频道</span>
+          <span class="schedule-status" role="cell"><span class="status-pill">预约开放</span></span>
+        </div>
+        <div class="schedule-row" role="row">
+          <span class="schedule-time" role="cell">12/04 20:30</span>
+          <span class="schedule-team" role="cell">夜场街球三对三</span>
+          <span role="cell">雨燕篮球直播 · 街头频道</span>
+          <span class="schedule-status" role="cell"><span class="status-pill">预约开放</span></span>
+        </div>
+        <div class="schedule-row" role="row">
+          <span class="schedule-time" role="cell">12/02 19:35</span>
+          <span class="schedule-team" role="cell">飞盾 vs 潮汐</span>
+          <span role="cell">雨燕篮球直播 · 主频道</span>
+          <span class="schedule-status" role="cell"><span class="status-pill done">已结束 · 可回看</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">赛事资讯</span>
+        <h2 id="newsTitle">雨燕篮球直播频道观察</h2>
+        <p>赛场之外，还有数据、人物与城市篮球的故事。以下内容由雨燕篮球直播编辑组整理，帮助你在开赛前读懂比赛。</p>
+      </div>
+
+      <div class="feed">
+        <article class="article">
+          <h3>三分雨背后：外线战术的三种常见形态</h3>
+          <p>从底角牵制到弧顶手递手，现代篮球的外线进攻越来越依赖空间。雨燕篮球直播在直播画面中标注了常见战术落位，帮助观众在快节奏回合中看清跑位意图，也让雨燕篮球直播在线观看更有参与感。</p>
+          <div class="article-foot">
+            <span>12/03 · 战术观察</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="128" aria-pressed="false">👍 <span>128</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <h3>城市邀请赛：业余球队如何打出职业感</h3>
+          <p>防守轮转、边线球战术、暂停时机，这些细节让城市邀请赛的观赏性大幅提升。雨燕篮球直播为基层赛事提供多机位转播，让更多人看到社区球场的认真与热血。</p>
+          <div class="article-foot">
+            <span>12/02 · 城市篮球</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="96" aria-pressed="false">👍 <span>96</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <h3>数据面板怎么看：篮板与回合数的关系</h3>
+          <p>单看篮板数并不能说明问题，节奏更快的球队天然拥有更多回合。雨燕体育篮球赛事直播的实时数据面板新增了每百回合效率，让对比更公平，也更接近专业解读。</p>
+          <div class="article-foot">
+            <span>12/02 · 数据解读</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="154" aria-pressed="false">👍 <span>154</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <h3>街球夜场：灯光、 soundtrack 与人群的距离</h3>
+          <p>街头篮球的魅力在于近距离。雨燕篮球直播在街球场边增设了环境收音与低角度机位，观众不只看到进球，还能听到球鞋摩擦地面的声音。</p>
+          <div class="article-foot">
+            <span>12/01 · 街头篮球</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="211" aria-pressed="false">👍 <span>211</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <h3>年轻球员观察：从校园联赛到职业舞台</h3>
+          <p>校园联赛正在成为人才通道。雨燕篮球直播持续记录高校球队的比赛，让更多有潜力的年轻人被球探看见，也让观众见证一条完整的成长路径。</p>
+          <div class="article-foot">
+            <span>12/01 · 人物观察</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="87" aria-pressed="false">👍 <span>87</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article">
+          <h3>观赛小贴士：如何在移动端获得更好画质</h3>
+          <p>弱网环境下可先关闭后台应用并选择自动清晰度，雨燕篮球直播在线观看会依据带宽动态调节码率。若使用投屏，建议保持手机与电视处于同一网络，减少中转延迟。</p>
+          <div class="article-foot">
+            <span>11/30 · 使用指南</span>
+            <div class="actions">
+              <button class="icon-btn like-btn" data-count="63" aria-pressed="false">👍 <span>63</span></button>
+              <button class="icon-btn fav-btn" aria-pressed="false">☆ 收藏</button>
+              <button class="icon-btn copy-btn">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于雨燕篮球直播的疑问解答</h2>
+        <p>整理观众最常提出的问题，帮助你更快进入比赛状态。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">雨燕篮球直播观看需要付费吗？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>大多数公共赛事频道免费开放，部分特别场次提供高清增强画质选项。雨燕篮球直播会提前在赛程页面标注观看方式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机流量观看会不会卡顿？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>雨燕篮球直播在线观看默认开启自适应码率，在网络波动时会平滑降低清晰度以保证连续性，网络恢复后自动提升画质。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">比赛结束后还能回看吗？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>可以。已结束的场次会在赛程页标记为可回看，雨燕体育篮球赛事直播同时提供关键时刻集锦与战术复盘内容。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何把直播投屏到电视？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>在移动端播放器中点击投屏图标，选择同一网络下的电视设备即可。若搜索不到设备，请检查路由器是否开启了设备隔离。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">城市赛事和街头赛事如何报名转播？<span class="arrow" aria-hidden="true">▼</span></button>
+          <div class="faq-a"><p>可通过页面底部的联系方式提交赛事信息，雨燕篮球直播会评估场地条件与赛程安排，为符合条件的赛事提供转播支持。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="joinTitle">加入雨燕篮球直播，和更多球迷一起看球</h2>
+        <p>订阅赛事提醒、收藏你关注的球队，开赛前收到提示。雨燕篮球直播让每一次跳球都不被错过。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#live">返回今日直播</a>
+          <button class="btn btn-ghost" id="shareBtn" type="button">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>雨燕篮球直播</h3>
+        <p>专注于篮球赛事的在线观看与内容整理，覆盖职业联赛、城市邀请赛、校园联赛与街头三对三。</p>
+        <p>稳定信号 · 实时数据 · 全场回看</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#live">今日直播</a></li>
+          <li><a href="#feature">观赛体验</a></li>
+          <li><a href="#schedule">赛程速览</a></li>
+          <li><a href="#news">赛事资讯</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>赛事频道</h3>
+        <ul>
+          <li><a href="#live">职业联赛直播</a></li>
+          <li><a href="#live">城市邀请赛</a></li>
+          <li><a href="#live">高校篮球联赛</a></li>
+          <li><a href="#live">街头三对三</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与合作</h3>
+        <p>赛事转播合作：event@yuyan-basketball.example</p>
+        <p>内容建议：editor@yuyan-basketball.example</p>
+        <p>服务时间：每日 10:00 – 23:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 雨燕篮球直播 · 本站内容仅用于赛事资讯与观赛导航</span>
+      <span>雨燕体育篮球赛事直播 · 响应式官网示例</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="backtop" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "雨燕篮球直播",
+  "alternateName": "雨燕篮球直播在线观看",
+  "url": "https://www.yuyan-basketball.example/",
+  "description": "雨燕篮球直播提供篮球赛事在线观看、实时比分与赛后回看，覆盖职业联赛、城市邀请赛与街头三对三。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "雨燕体育",
+    "url": "https://www.yuyan-basketball.example/",
+    "logo": "https://www.yuyan-basketball.example/logo.png"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  if(navToggle && mainNav){
+    navToggle.addEventListener('click', function(){
+      var open = mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+    });
+    mainNav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A' && window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  /* Toast */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    if(!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#matchGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('is-active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('is-active');
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var ok = (f === 'all' || card.getAttribute('data-type') === f);
+        card.style.display = ok ? '' : 'none';
+        if(ok) visible++;
+      });
+      showToast('已筛选出 ' + visible + ' 场赛事');
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var on = btn.classList.toggle('is-like');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      span.textContent = on ? (base + 1) : base;
+      showToast(on ? '已为这篇内容点赞' : '已取消点赞');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('is-on');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      function done(){
+        btn.classList.add('is-on');
+        btn.textContent = '✓ 已复制';
+        showToast('链接已复制，分享给球友吧');
+        setTimeout(function(){
+          btn.classList.remove('is-on');
+          btn.textContent = '复制链接';
+        }, 2000);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done).catch(function(){ legacyCopy(url, done); });
+      }else{
+        legacyCopy(url, done);
+      }
+    });
+  });
+  function legacyCopy(text, cb){
+    try{
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      cb();
+    }catch(e){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  }
+
+  /* 分享 */
+  var shareBtn = document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click', function(){
+      var data = {
+        title: document.title,
+        text: '雨燕篮球直播，稳定清晰的篮球赛事在线观看',
+        url: window.location.href
+      };
+      if(navigator.share){
+        navigator.share(data).then(function(){ showToast('分享成功'); }).catch(function(){});
+      }else{
+        showToast('请复制浏览器地址，分享给好友');
+      }
+    });
+  }
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      var ans = q.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = '0px';
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      ans.style.maxHeight = expanded ? '0px' : ans.scrollHeight + 'px';
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ backTop.classList.add('show'); }
+    else{ backTop.classList.remove('show'); }
+  }, {passive:true});
+  if(backTop){
+    backTop.addEventListener('click', function(){
+      window.scrollTo({top:0, behavior:'smooth'});
+    });
+  }
+})();
+</script>
+</body>
+</html>
